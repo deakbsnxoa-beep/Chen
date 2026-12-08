@@ -1,9 +1,4 @@
-name = "adisak"
-age = 16
-height = 1.68
-score1 = 20
-score2 = 30
-total =score1+score2
-print ("ชื่อ : ",name)
-print ("อายุ : ",age)
-print (total)
+print ("Hello")
+print ("I studd price")
+print ("ฉันชื่อ อดิศักดิ์")
+print ("ทำงานอยู๋ที่วิทยาลัยการอาชีพบ้านโปร่ง")
